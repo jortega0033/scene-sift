@@ -223,5 +223,16 @@
       }
     ]
   },
-  "cleanupPeriodDays": 30
+  "cleanupPeriodDays": 30,
+  "extraKnownMarketplaces": {
+    "egm": {
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "egm@egm": true
+  }
 }
