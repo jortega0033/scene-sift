@@ -51,7 +51,7 @@ export default tseslint.config(
     },
   },
   {
-    ignores: ['dist/**', 'dist-electron/**', 'release/**', 'coverage/**'],
+    ignores: ['dist/**', 'dist-electron/**', 'release/**', 'coverage/**', '.claude/**'],
   },
   eslintConfigPrettier,
 );
